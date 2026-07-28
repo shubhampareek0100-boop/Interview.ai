@@ -12,8 +12,7 @@ import InterviewReport from './pages/InterviewReport'
 
 import { setUserData } from './redux/userSlice'
 
-export const ServerUrl = "http://localhost:8000"
-
+export const ServerUrl="https://interview-ai-mz2m.onrender.com"
 function App() {
 
   const dispatch = useDispatch()
